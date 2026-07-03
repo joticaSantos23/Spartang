@@ -1,0 +1,69 @@
+// src/css/app.scss
+// Tema "Spartan" - negro, dorado y rojo
+
+:root {
+  --spartan-black: #0d0d0d;
+  --spartan-black-2: #1a1a1a;
+  --spartan-black-3: #232323;
+  --spartan-gold: #d4af37;
+  --spartan-gold-light: #f1d67a;
+  --spartan-red: #8b0000;
+  --spartan-red-bright: #c41e3a;
+}
+
+body {
+  background: var(--spartan-black);
+  color: #eee;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+// Titulares con tipografía clásica/agresiva
+.font-spartan {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+}
+
+.text-gold {
+  color: var(--spartan-gold) !important;
+}
+
+.text-spartan-red {
+  color: var(--spartan-red-bright) !important;
+}
+
+.bg-spartan-black {
+  background: var(--spartan-black) !important;
+}
+
+.bg-spartan-panel {
+  background: linear-gradient(180deg, var(--spartan-black-2) 0%, var(--spartan-black) 100%) !important;
+}
+
+// Textura sutil tipo "metal rayado" de fondo
+.spartan-bg {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 50% -10%, rgba(212, 175, 55, 0.08), transparent 60%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 2px, transparent 2px, transparent 6px),
+    var(--spartan-black);
+}
+
+.spartan-border {
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.spartan-border-thick {
+  border: 2px solid var(--spartan-gold);
+}
+
+// Scrollbar temática
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--spartan-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--spartan-red);
+  border-radius: 6px;
+}
